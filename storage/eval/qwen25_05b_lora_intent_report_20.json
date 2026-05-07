@@ -1,0 +1,289 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter_path": "adapters/qwen25_05b_intent_lora",
+    "input": "data/sft/intent_test.jsonl",
+    "total": 20,
+    "correct": 2,
+    "accuracy": 0.1,
+    "macro_f1": 0.0765
+  },
+  "per_class": {
+    "logistics_query": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1
+    },
+    "order_query": {
+      "precision": 0.5,
+      "recall": 0.1667,
+      "f1": 0.25,
+      "support": 6
+    },
+    "return_refund": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "exchange_after_sale": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    },
+    "invoice_query": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    },
+    "product_consult": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    "human_transfer": {
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.2857,
+      "support": 5
+    }
+  },
+  "confusion_matrix": {
+    "logistics_query": {
+      "logistics_query": 0,
+      "order_query": 1,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "order_query": {
+      "logistics_query": 3,
+      "order_query": 1,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 2
+    },
+    "return_refund": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "exchange_after_sale": {
+      "logistics_query": 1,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 1,
+      "__invalid__": 1
+    },
+    "invoice_query": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 3
+    },
+    "product_consult": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 2
+    },
+    "human_transfer": {
+      "logistics_query": 2,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 1,
+      "__invalid__": 2
+    }
+  },
+  "details": [
+    {
+      "id": "intent_test_0001",
+      "text": "请问，这个问题需要人工处理",
+      "label": "human_transfer",
+      "pred": "__invalid__",
+      "raw_output": "吗谢谢！ 标签：",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0002",
+      "text": "客服你好，这个商品是不是正品帮我看下",
+      "label": "product_consult",
+      "pred": "__invalid__",
+      "raw_output": "谢谢\n\n标签：",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0003",
+      "text": "帮我看看快递有没有丢件",
+      "label": "logistics_query",
+      "pred": "order_query",
+      "raw_output": "谢谢尽快处理过来帮我看下这个订单有没有付款成功谢谢尽快处理过来帮我看下这个",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0004",
+      "text": "帮我看下，帮我接人工客服",
+      "label": "human_transfer",
+      "pred": "__invalid__",
+      "raw_output": "谢谢。 标签：",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0005",
+      "text": "发票能重新开吗可以吗",
+      "label": "invoice_query",
+      "pred": "__invalid__",
+      "raw_output": "谢谢\n\n只输出一个标签，不要解释。\n\n只能输出一个标签，不要解释。\n\n\nlog",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0006",
+      "text": "客服你好，发票可以开专票吗可以吗",
+      "label": "invoice_query",
+      "pred": "__invalid__",
+      "raw_output": "谢谢\n\n用户消息属于哪一类电商客服意图。可以吗谢谢这个标签。 这个",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0007",
+      "text": "帮我看下，订单OD20250002是不是取消了帮我看下",
+      "label": "order_query",
+      "pred": "logistics_query",
+      "raw_output": "谢谢\n\n标签：logistics_query。",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0008",
+      "text": "帮我看下，订单状态为什么一直没变帮我看下",
+      "label": "order_query",
+      "pred": "logistics_query",
+      "raw_output": "谢谢\n\n标签：logistics_query。",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0009",
+      "text": "美妆个护商品能退吗帮我看下",
+      "label": "product_consult",
+      "pred": "__invalid__",
+      "raw_output": "标签谢谢\n\n用户消息属于哪一类电商客服意图。可以只输出一个标签，不要解释",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0010",
+      "text": "请问，换货需要重新下单吗谢谢",
+      "label": "exchange_after_sale",
+      "pred": "__invalid__",
+      "raw_output": "只输出一个标签，不要解释。\n\n只能输出一个标签，不要解释。 用户消息：",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0011",
+      "text": "客服你好，帮我确认订单金额",
+      "label": "order_query",
+      "pred": "__invalid__",
+      "raw_output": "谢谢。 标签：()。()。()。()。()。()。()。",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0012",
+      "text": "麻烦问一下，颜色发错了我要换一个谢谢",
+      "label": "exchange_after_sale",
+      "pred": "human_transfer",
+      "raw_output": "。 联系人工客服。 联系人工客服。 联系人工",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0013",
+      "text": "客服你好，帮我看看这个订单有没有付款成功怎么处理",
+      "label": "order_query",
+      "pred": "__invalid__",
+      "raw_output": "谢谢\n\n只输出一个标签，不要解释。\n\n只能输出一个标签，不要解释。\n\n\nlog",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0014",
+      "text": "帮我看下，这个机器人解决不了",
+      "label": "human_transfer",
+      "pred": "logistics_query",
+      "raw_output": "谢谢。 标签：logistics_query、human_transfer、return_refund、exchange_after_sale",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0015",
+      "text": "客服你好，税号在哪里填写麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "__invalid__",
+      "raw_output": "谢谢。 标签：()。()。()。()。()。()。()。",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0016",
+      "text": "我想确认一下订单信息",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "谢谢尽快处理谢谢等待回复可以吗帮我看下这个订单有没有付款成功谢谢尽快处理这个",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0017",
+      "text": "请问，这个机器人解决不了",
+      "label": "human_transfer",
+      "pred": "logistics_query",
+      "raw_output": "谢谢。 标签：logistics_query、human_transfer、return_refund、exchange_after_sale",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0018",
+      "text": "你好，订单状态为什么一直没变",
+      "label": "order_query",
+      "pred": "logistics_query",
+      "raw_output": "谢谢。 标签：logistics_query\n\n请判断下面用户消息属于哪一类电商客服",
+      "correct": false
+    },
+    {
+      "id": "intent_test_0019",
+      "text": "帮我看下，转接人工服务",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "谢谢。 标签：human_transfer\n用户消息：帮我看下，转接人工服务",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0020",
+      "text": "麻烦问一下，换货运费谁承担",
+      "label": "exchange_after_sale",
+      "pred": "logistics_query",
+      "raw_output": "谢谢\n\n标签：logistics_query。",
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,2569 @@
+{
+  "summary": {
+    "total": 350,
+    "correct": 349,
+    "accuracy": 0.9971,
+    "macro_f1": 0.9971
+  },
+  "per_class": {
+    "logistics_query": {
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.9899,
+      "support": 50
+    },
+    "order_query": {
+      "precision": 0.9804,
+      "recall": 1.0,
+      "f1": 0.9901,
+      "support": 50
+    },
+    "return_refund": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    },
+    "exchange_after_sale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    },
+    "invoice_query": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    },
+    "product_consult": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    },
+    "human_transfer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    }
+  },
+  "confusion_matrix": {
+    "logistics_query": {
+      "logistics_query": 49,
+      "order_query": 1,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0
+    },
+    "order_query": {
+      "logistics_query": 0,
+      "order_query": 50,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0
+    },
+    "return_refund": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 50,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0
+    },
+    "exchange_after_sale": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 50,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0
+    },
+    "invoice_query": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 50,
+      "product_consult": 0,
+      "human_transfer": 0
+    },
+    "product_consult": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 50,
+      "human_transfer": 0
+    },
+    "human_transfer": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 50
+    }
+  },
+  "details": [
+    {
+      "id": "intent_large_0032",
+      "text": "你好，快递是不是已经发货了帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0222",
+      "text": "麻烦问一下，税号在哪里填写",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0235",
+      "text": "麻烦问一下，订单完成后还能开发票吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0280",
+      "text": "请问，这个商品还有库存吗谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0198",
+      "text": "能不能换成白色帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0347",
+      "text": "麻烦问一下，请让人工客服处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0001",
+      "text": "请问，帮我查一下快递进度",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0070",
+      "text": "麻烦问一下，订单详情能帮我看一下吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0104",
+      "text": "商品少件了我要退掉怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0053",
+      "text": "你好，帮我看看这个订单有没有付款成功谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0333",
+      "text": "麻烦问一下，给我人工客服帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0034",
+      "text": "你好，帮我查一下包裹进度",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0239",
+      "text": "麻烦问一下，我要开发票谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0008",
+      "text": "麻烦问一下，为什么物流一直停在运输中",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0089",
+      "text": "你好，订单OD20250002手机号13912345678帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0002",
+      "text": "请问，订单OD20250001的物流到哪了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0058",
+      "text": "查询订单OD20250001，手机号13800000001",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0345",
+      "text": "你好，帮我接人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0123",
+      "text": "签收1天了不想要了可以退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0006",
+      "text": "麻烦问一下，物流超过3天没更新怎么办",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0348",
+      "text": "帮我接人工客服帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0244",
+      "text": "发票什么时候能开出来帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0228",
+      "text": "请问，订单完成后还能开发票吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0303",
+      "text": "你好，这个机器人解决不了怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0052",
+      "text": "麻烦问一下，我想查一下刚才下的订单谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0082",
+      "text": "订单详情能帮我看一下吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0056",
+      "text": "你好，我的订单现在处理到哪一步了怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0260",
+      "text": "这个耳机有什么颜色怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0276",
+      "text": "你好，平台主要卖哪些商品谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0133",
+      "text": "请问，七天无理由退货怎么操作帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0281",
+      "text": "商品页面显示有库存是真的吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0331",
+      "text": "帮我接人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0179",
+      "text": "请问，换货需要多久",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0031",
+      "text": "麻烦问一下，货物现在是什么状态",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0069",
+      "text": "麻烦问一下，查询订单OD20250001，手机号13800000001谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0304",
+      "text": "你好，帮我接人工客服帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0035",
+      "text": "为什么物流一直停在运输中怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0188",
+      "text": "请问，收到的不是我买的颜色怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0311",
+      "text": "我要找真人客服谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0148",
+      "text": "七天无理由退货怎么操作",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0262",
+      "text": "这个商品保修范围是什么",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0048",
+      "text": "我的物流到哪里了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0189",
+      "text": "你好，收到的不是我买的颜色",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0076",
+      "text": "请问，订单OD20250002手机号13912345678",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0143",
+      "text": "你好，商品破损了我要退掉谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0079",
+      "text": "订单OD20258888手机号13800000002",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0321",
+      "text": "我要转人工",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0108",
+      "text": "麻烦问一下，帮我办理退货申请",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0054",
+      "text": "帮我看看这个订单有没有付款成功",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0258",
+      "text": "麻烦问一下，这个商品适合什么场景怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0060",
+      "text": "我的订单现在处理到哪一步了",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0101",
+      "text": "请问，帮我办理退货申请",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0157",
+      "text": "你好，型号不对怎么换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0092",
+      "text": "订单OD20251234手机号13800000001",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0097",
+      "text": "订单OD20250001手机号13800000002怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0098",
+      "text": "你好，订单详情能帮我看一下吗怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0297",
+      "text": "麻烦问一下，这个商品保修范围是什么",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0307",
+      "text": "我不想和机器人说了",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0132",
+      "text": "你好，商品破损了我要退掉",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0246",
+      "text": "麻烦问一下，订单完成后还能开发票吗帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0229",
+      "text": "发票抬头可以写公司吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0141",
+      "text": "我要申请退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0178",
+      "text": "你好，颜色发错了我要换一个",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0005",
+      "text": "帮我查一下物流进度帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0065",
+      "text": "这个订单是不是已经完成了谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0144",
+      "text": "麻烦问一下，帮我办理退货申请谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0328",
+      "text": "你好，给我人工客服怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0279",
+      "text": "请问，商品页面显示有库存是真的吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0107",
+      "text": "你好，商品少件了我要退掉",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0339",
+      "text": "帮我接人工客服谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0335",
+      "text": "你好，这个问题需要人工处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0025",
+      "text": "麻烦问一下，帮我查一下物流进度怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0240",
+      "text": "你好，发票抬头可以写公司吗怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0126",
+      "text": "退货后多久能退款怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0241",
+      "text": "你好，税号在哪里填写谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0184",
+      "text": "商品规格不对想换货帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0110",
+      "text": "退货运费谁承担怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0169",
+      "text": "换货运费谁承担",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0003",
+      "text": "快递显示派送中多久能到帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0329",
+      "text": "你好，帮我接人工客服怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0207",
+      "text": "你好，我要开发票谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0055",
+      "text": "我的订单现在处理到哪一步了谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0154",
+      "text": "能不能换成大一号怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0012",
+      "text": "帮我查一下包裹进度帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0068",
+      "text": "麻烦问一下，订单OD20250002手机号13800000001怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0164",
+      "text": "请问，收到的不是我买的颜色",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0106",
+      "text": "请问，退货运费谁承担怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0120",
+      "text": "签收1天了不想要了可以退吗帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0150",
+      "text": "你好，这个东西不想要了能退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0231",
+      "text": "麻烦问一下，发票什么时候能开出来",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0196",
+      "text": "我想换货帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0128",
+      "text": "请问，商品坏了我要退掉怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0172",
+      "text": "尺码不合适能不能换怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0124",
+      "text": "麻烦问一下，七天无理由退货怎么操作",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0017",
+      "text": "快递怎么还没更新",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0252",
+      "text": "麻烦问一下，这个数码配件支持保修吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0237",
+      "text": "帮我申请一下发票怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0216",
+      "text": "麻烦问一下，税号在哪里填写怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0254",
+      "text": "麻烦问一下，这款商品有什么规格谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0318",
+      "text": "让真人联系我",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0139",
+      "text": "麻烦问一下，商品少件了我要退掉谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0170",
+      "text": "请问，换货运费谁承担谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0349",
+      "text": "你好，我要找真人客服帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0075",
+      "text": "麻烦问一下，我想查一下刚才下的订单",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0138",
+      "text": "你好，七天无理由退货怎么操作",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0117",
+      "text": "你好，帮我办理退货申请谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0247",
+      "text": "你好，发票什么时候能开出来",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0176",
+      "text": "收到的不是我买的颜色谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0085",
+      "text": "订单OD20250002是什么状态",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0245",
+      "text": "你好，发票邮箱可以改吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0033",
+      "text": "请问，帮我查一下包裹进度",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0295",
+      "text": "这个商品适合什么场景怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0219",
+      "text": "麻烦问一下，税号在哪里填写帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0125",
+      "text": "你好，七天无理由退货怎么操作怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0072",
+      "text": "你好，帮我看看这个订单有没有付款成功",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0013",
+      "text": "请问，快递怎么还没更新谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0156",
+      "text": "商品规格不对想换货谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0009",
+      "text": "请问，我的物流到哪里了谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0043",
+      "text": "麻烦问一下，快递显示派送中多久能到谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0269",
+      "text": "请问，这个商品保修范围是什么",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0183",
+      "text": "能不能换成黑色谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0234",
+      "text": "我要开发票帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0007",
+      "text": "你好，快递显示派送中多久能到",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0077",
+      "text": "帮我看看这个订单有没有付款成功谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0230",
+      "text": "个人发票和企业发票有什么区别怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0226",
+      "text": "个人发票和企业发票有什么区别谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0238",
+      "text": "发票抬头可以写公司吗帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0288",
+      "text": "请问，这个商品适合什么场景谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0100",
+      "text": "麻烦问一下，订单OD20250001手机号13800000001谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0332",
+      "text": "请问，这个问题需要人工处理帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0096",
+      "text": "帮我查一下订单OD20258888",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0094",
+      "text": "请问，查询订单OD20258888，手机号13912345678",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0041",
+      "text": "请问，物流现在是什么状态谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0134",
+      "text": "麻烦问一下，退货运费谁承担",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0278",
+      "text": "这个商品保修范围是什么帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0181",
+      "text": "你好，收到的不是我买的颜色怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0064",
+      "text": "你好，我想确认一下订单信息谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0296",
+      "text": "你好，平台主要卖哪些商品",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0205",
+      "text": "发票抬头可以写公司吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0186",
+      "text": "请问，尺码不合适能不能换谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0268",
+      "text": "这个数码配件支持保修吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0088",
+      "text": "订单OD20250001手机号13800000001",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0212",
+      "text": "请问，税号在哪里填写帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0340",
+      "text": "请问，我要投诉，转人工",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0350",
+      "text": "麻烦问一下，这个问题需要人工处理怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0271",
+      "text": "你好，商品页面显示有库存是真的吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0129",
+      "text": "我想退货谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0122",
+      "text": "商品少件了我要退掉",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0185",
+      "text": "麻烦问一下，型号不对怎么换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0049",
+      "text": "我的包裹多久能送到帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0147",
+      "text": "麻烦问一下，我想退货谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0319",
+      "text": "这个机器人解决不了",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0256",
+      "text": "请问，这个耳机有什么颜色",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0142",
+      "text": "请问，商品有质量问题了我要退掉",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0192",
+      "text": "能不能换成黑色怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0317",
+      "text": "请让人工客服处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0099",
+      "text": "订单OD20251234是什么状态帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0171",
+      "text": "能不能换成小一号帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0153",
+      "text": "麻烦问一下，换货运费谁承担",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0294",
+      "text": "麻烦问一下，商品页面显示有库存是真的吗谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0293",
+      "text": "家居用品支持七天无理由吗怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0308",
+      "text": "请问，帮我接人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0336",
+      "text": "请问，帮我接人工客服怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0095",
+      "text": "订单OD20250002手机号13912345678谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0173",
+      "text": "请问，型号不对怎么换货帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0266",
+      "text": "这个数码配件支持保修吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0116",
+      "text": "怎么申请退货",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0201",
+      "text": "麻烦问一下，帮我申请一下发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0232",
+      "text": "税号在哪里填写",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0019",
+      "text": "我的包裹多久能送到怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0130",
+      "text": "请问，商品坏了我要退掉帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0091",
+      "text": "请问，订单OD20250001是什么状态",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0344",
+      "text": "让真人联系我怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0152",
+      "text": "你好，能不能换成小一号",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0285",
+      "text": "请问，这个数码配件支持保修吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0078",
+      "text": "请问，我想确认一下订单信息怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0162",
+      "text": "尺码不合适能不能换帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0114",
+      "text": "麻烦问一下，签收7天了不想要了可以退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0121",
+      "text": "退货后多久能退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0018",
+      "text": "快递是不是已经发货了谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0292",
+      "text": "麻烦问一下，商品页面显示有库存是真的吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0039",
+      "text": "麻烦问一下，我的物流到哪里了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0313",
+      "text": "我要投诉，转人工",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0197",
+      "text": "请问，型号不对怎么换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0083",
+      "text": "你好，我想确认一下订单信息帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0320",
+      "text": "麻烦问一下，我要找真人客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0324",
+      "text": "你好，帮我接人工客服谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0165",
+      "text": "换货运费谁承担谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0326",
+      "text": "让真人联系我谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0323",
+      "text": "麻烦问一下，给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0115",
+      "text": "麻烦问一下，这个东西不想要了能退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0259",
+      "text": "请问，这个商品适合什么场景帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0145",
+      "text": "这个东西不想要了能退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0194",
+      "text": "收到的不是我买的颜色怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0119",
+      "text": "你好，退货运费谁承担怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0127",
+      "text": "你好，这个东西不想要了能退吗谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0302",
+      "text": "你好，让真人联系我帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0046",
+      "text": "订单OD20250002的快递到哪了帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0225",
+      "text": "你好，帮我申请一下发票怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0282",
+      "text": "麻烦问一下，这个商品还有库存吗怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0202",
+      "text": "请问，帮我申请一下发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0275",
+      "text": "请问，商品页面显示有库存是真的吗谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0264",
+      "text": "商品页面显示有库存是真的吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0287",
+      "text": "麻烦问一下，这个商品还有库存吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0045",
+      "text": "你好，我的包裹多久能送到帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0051",
+      "text": "订单详情能帮我看一下吗怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0066",
+      "text": "你好，帮我查一下订单OD20250002",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0211",
+      "text": "请问，怎么申请电子发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0315",
+      "text": "我要找真人客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0061",
+      "text": "这个订单是不是已经完成了",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0038",
+      "text": "麻烦问一下，快递现在是什么状态",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0209",
+      "text": "我要开发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0166",
+      "text": "型号不对怎么换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0210",
+      "text": "请问，税号在哪里填写谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0187",
+      "text": "麻烦问一下，收到的不是我买的颜色",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0242",
+      "text": "发票邮箱可以改吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0277",
+      "text": "这款商品有什么规格谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0199",
+      "text": "麻烦问一下，能不能换成小一号谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0050",
+      "text": "你好，订单OD20251234的包裹到哪了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0267",
+      "text": "麻烦问一下，这个耳机有什么颜色怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0136",
+      "text": "你好，退货运费谁承担帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0030",
+      "text": "我的快递到哪里了怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0163",
+      "text": "颜色发错了我要换一个",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0284",
+      "text": "麻烦问一下，平台主要卖哪些商品",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0020",
+      "text": "麻烦问一下，快递怎么还没更新怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0253",
+      "text": "这个商品适合什么场景谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0200",
+      "text": "你好，换货运费谁承担",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0086",
+      "text": "请问，查询订单OD20250002，手机号13912345678",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0298",
+      "text": "这个商品保修范围是什么怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0087",
+      "text": "请问，帮我查一下订单OD20250001谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0191",
+      "text": "麻烦问一下，换货需要多久",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0314",
+      "text": "让真人联系我帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0223",
+      "text": "你好，发票抬头可以写公司吗帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0102",
+      "text": "麻烦问一下，这个东西不想要了能退吗帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0021",
+      "text": "物流现在是什么状态谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0135",
+      "text": "麻烦问一下，七天无理由退货怎么操作怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0103",
+      "text": "你好，我要申请退款帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0151",
+      "text": "请问，能不能换成黑色怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0251",
+      "text": "你好，这个数码配件支持保修吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0063",
+      "text": "帮我查一下订单OD20250001",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0028",
+      "text": "请问，物流现在是什么状态帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0217",
+      "text": "帮我申请一下发票谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0112",
+      "text": "麻烦问一下，怎么申请退货",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0023",
+      "text": "快递显示派送中多久能到怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0346",
+      "text": "请问，给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0265",
+      "text": "这个商品适合什么场景",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0300",
+      "text": "美妆个护商品能退吗谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0305",
+      "text": "给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0274",
+      "text": "家居用品支持七天无理由吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0341",
+      "text": "我要投诉，转人工怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0243",
+      "text": "麻烦问一下，企业发票需要什么信息帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0334",
+      "text": "你好，请让人工客服处理帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0316",
+      "text": "麻烦问一下，这个机器人解决不了",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0084",
+      "text": "麻烦问一下，订单OD20250001手机号13912345678",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0248",
+      "text": "发票什么时候能开出来",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0011",
+      "text": "订单OD20250001的包裹到哪了谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0261",
+      "text": "麻烦问一下，家居用品支持七天无理由吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0301",
+      "text": "我不想和机器人说了怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0283",
+      "text": "家居用品支持七天无理由吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0214",
+      "text": "发票邮箱可以改吗怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0208",
+      "text": "你好，帮我申请一下发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0220",
+      "text": "你好，个人发票和企业发票有什么区别",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0161",
+      "text": "我想换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0040",
+      "text": "帮我查一下货物进度帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0236",
+      "text": "你好，税号在哪里填写怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0010",
+      "text": "我的包裹多久能送到",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0224",
+      "text": "个人发票和企业发票有什么区别",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0022",
+      "text": "快递是不是已经发货了怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0204",
+      "text": "请问，税号在哪里填写",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0037",
+      "text": "物流怎么还没更新",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0182",
+      "text": "尺码不合适能不能换",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0257",
+      "text": "你好，这款商品有什么规格",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0118",
+      "text": "请问，七天无理由退货怎么操作",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0273",
+      "text": "美妆个护商品能退吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0195",
+      "text": "麻烦问一下，换货运费谁承担帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0067",
+      "text": "请问，订单OD20258888手机号13912345678帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0090",
+      "text": "麻烦问一下，我的订单现在处理到哪一步了",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0299",
+      "text": "请问，这款商品有什么规格谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0255",
+      "text": "请问，这个商品还有库存吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0289",
+      "text": "美妆个护商品能退吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0062",
+      "text": "麻烦问一下，这个订单是不是已经完成了",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0168",
+      "text": "颜色不对可以换货吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0149",
+      "text": "你好，怎么申请退货谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0131",
+      "text": "七天无理由退货怎么操作帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0071",
+      "text": "我想查一下刚才下的订单怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0109",
+      "text": "请问，我要申请退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0155",
+      "text": "我想换货谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0105",
+      "text": "这个东西不想要了能退吗帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0338",
+      "text": "给我人工客服谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0029",
+      "text": "麻烦问一下，物流超过5天没更新怎么办谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0203",
+      "text": "请问，企业发票需要什么信息",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0113",
+      "text": "请问，商品有质量问题了我要退掉谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0024",
+      "text": "你好，我的包裹到哪里了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0158",
+      "text": "规格发错可以换货吗怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0270",
+      "text": "你好，平台主要卖哪些商品怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0250",
+      "text": "请问，发票什么时候能开出来怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0146",
+      "text": "你好，这个东西不想要了能退吗帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0057",
+      "text": "帮我查一下订单OD20250001谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0221",
+      "text": "麻烦问一下，订单完成后还能开发票吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0177",
+      "text": "请问，商品规格不对想换货谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0059",
+      "text": "你好，订单详情能帮我看一下吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0263",
+      "text": "商品页面显示有库存是真的吗怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0327",
+      "text": "我要转人工谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0310",
+      "text": "你好，我要转人工",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0213",
+      "text": "你好，企业发票需要什么信息",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0309",
+      "text": "请问，让真人联系我",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0249",
+      "text": "请问，个人发票和企业发票有什么区别谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0218",
+      "text": "你好，怎么申请电子发票怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0227",
+      "text": "你好，订单完成后还能开发票吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0342",
+      "text": "我要投诉，转人工帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0042",
+      "text": "快递显示派送中多久能到",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0026",
+      "text": "你好，为什么物流一直停在运输中怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0322",
+      "text": "我要转人工怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0080",
+      "text": "麻烦问一下，这个订单是不是已经完成了帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0027",
+      "text": "为什么物流一直停在运输中",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0044",
+      "text": "订单OD20251234的物流到哪了谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0306",
+      "text": "我要投诉，转人工谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0291",
+      "text": "麻烦问一下，这个耳机有什么颜色",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0167",
+      "text": "麻烦问一下，换货运费谁承担怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0160",
+      "text": "请问，尺码不合适能不能换",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0190",
+      "text": "型号发错可以换货吗谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0081",
+      "text": "麻烦问一下，订单OD20250001是什么状态",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0175",
+      "text": "能不能换成黑色帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0233",
+      "text": "你好，发票邮箱可以改吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0215",
+      "text": "怎么申请电子发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0193",
+      "text": "收到的不是我买的颜色",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0111",
+      "text": "这个东西不想要了能退吗谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0272",
+      "text": "你好，这个商品还有库存吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0047",
+      "text": "请问，订单OD20250001的快递到哪了怎么处理",
+      "label": "logistics_query",
+      "pred": "order_query",
+      "correct": false
+    },
+    {
+      "id": "intent_large_0016",
+      "text": "麻烦问一下，我的包裹多久能送到",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0325",
+      "text": "麻烦问一下，我要投诉，转人工帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0073",
+      "text": "我想查一下刚才下的订单帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0036",
+      "text": "麻烦问一下，物流怎么还没更新",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0206",
+      "text": "发票邮箱可以改吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0290",
+      "text": "这款商品有什么规格",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0074",
+      "text": "请问，订单OD20258888是什么状态帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0343",
+      "text": "麻烦问一下，我要转人工帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0004",
+      "text": "快递是不是已经发货了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0180",
+      "text": "麻烦问一下，换货运费谁承担谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0174",
+      "text": "尺码不合适可以换货吗帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0159",
+      "text": "换货需要多久",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0140",
+      "text": "帮我办理退货申请帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0093",
+      "text": "请问，帮我看看这个订单有没有付款成功",
+      "label": "order_query",
+      "pred": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0015",
+      "text": "请问，帮我查一下包裹进度帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0137",
+      "text": "七天无理由退货怎么操作怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0337",
+      "text": "你好，给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0312",
+      "text": "这个问题需要人工处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0014",
+      "text": "快递显示派送中多久能到谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0286",
+      "text": "这个商品还有库存吗谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_large_0330",
+      "text": "麻烦问一下，我要投诉，转人工",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "correct": true
+    }
+  ]
+}

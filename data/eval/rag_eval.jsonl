@@ -1,0 +1,15 @@
+{"id":"rag_001","query":"签收 3 天不想要了可以退货吗","expected_source":"售后政策.md","expected_keywords":["7 天","未使用","不影响二次销售"],"category":"return_policy"}
+{"id":"rag_002","query":"哪些商品不支持七天无理由退货","expected_source":"售后政策.md","expected_keywords":["生鲜","水果","定制"],"category":"return_policy"}
+{"id":"rag_003","query":"商品破损了谁承担退货运费","expected_source":"售后政策.md","expected_keywords":["质量问题","平台承担","退货运费"],"category":"return_shipping_fee"}
+{"id":"rag_004","query":"用户自己买错规格退货运费谁出","expected_source":"售后政策.md","expected_keywords":["用户个人原因","用户承担","寄回运费"],"category":"return_shipping_fee"}
+{"id":"rag_005","query":"退货后多久能收到退款","expected_source":"售后政策.md","expected_keywords":["1 至 3 个工作日","原路退回"],"category":"refund_time"}
+{"id":"rag_006","query":"普通商品多久发货","expected_source":"物流政策.md","expected_keywords":["24 小时","48 小时"],"category":"shipping_time"}
+{"id":"rag_007","query":"订单超过 48 小时还没发货怎么办","expected_source":"物流政策.md","expected_keywords":["延迟发货","缺货","退款"],"category":"delayed_shipping"}
+{"id":"rag_008","query":"已经发货了还能修改地址吗","expected_source":"物流政策.md","expected_keywords":["已发货","无法直接修改地址","物流公司"],"category":"address_change"}
+{"id":"rag_009","query":"物流 7 天没有更新怎么处理","expected_source":"物流政策.md","expected_keywords":["7 天","物流核查","补发或退款"],"category":"lost_package"}
+{"id":"rag_010","query":"怎么查询订单物流状态","expected_source":"物流政策.md","expected_keywords":["订单号","物流状态","订单中心"],"category":"logistics_query"}
+{"id":"rag_011","query":"平台主要卖哪些商品","expected_source":"商品说明.md","expected_keywords":["服饰","数码配件","家居用品"],"category":"product_info"}
+{"id":"rag_012","query":"商品显示有库存但是付款后缺货怎么办","expected_source":"商品说明.md","expected_keywords":["库存不足","退款","更换同类商品"],"category":"stock"}
+{"id":"rag_013","query":"买错尺码退换货运费谁承担","expected_source":"商品说明.md","expected_keywords":["用户选择错误","用户承担","寄回运费"],"category":"product_spec"}
+{"id":"rag_014","query":"企业发票需要提供什么信息","expected_source":"商品说明.md","expected_keywords":["企业名称","税号","邮箱"],"category":"invoice"}
+{"id":"rag_015","query":"数码配件保修范围是什么","expected_source":"商品说明.md","expected_keywords":["保修","非人为损坏","功能故障"],"category":"warranty"}

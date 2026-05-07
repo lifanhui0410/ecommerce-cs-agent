@@ -1,0 +1,32 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+logs/
+storage/audit/
+storage/faiss/index.faiss
+
+adapters/
+*.safetensors
+
+.cache/
+.mlx/
+
+# runtime logs
+*.log
+logs/
+logs_main_service.log
+logs_order_service.log
+
+# secrets
+.env
+
+# model weights
+adapters/
+*.safetensors
+
+# cache
+__pycache__/
+*.pyc
+.DS_Store

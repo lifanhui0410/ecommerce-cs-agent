@@ -1,0 +1,3279 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter_path": "adapters/qwen25_05b_intent_lora",
+    "input": "data/sft/intent_test.jsonl",
+    "total": 350,
+    "correct": 350,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "per_class": {
+    "logistics_query": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 55
+    },
+    "order_query": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 53
+    },
+    "return_refund": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 53
+    },
+    "exchange_after_sale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 39
+    },
+    "invoice_query": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 51
+    },
+    "product_consult": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 48
+    },
+    "human_transfer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 51
+    }
+  },
+  "confusion_matrix": {
+    "logistics_query": {
+      "logistics_query": 55,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "order_query": {
+      "logistics_query": 0,
+      "order_query": 53,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "return_refund": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 53,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "exchange_after_sale": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 39,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "invoice_query": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 51,
+      "product_consult": 0,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "product_consult": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 48,
+      "human_transfer": 0,
+      "__invalid__": 0
+    },
+    "human_transfer": {
+      "logistics_query": 0,
+      "order_query": 0,
+      "return_refund": 0,
+      "exchange_after_sale": 0,
+      "invoice_query": 0,
+      "product_consult": 0,
+      "human_transfer": 51,
+      "__invalid__": 0
+    }
+  },
+  "details": [
+    {
+      "id": "intent_test_0001",
+      "text": "请问，这个问题需要人工处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0002",
+      "text": "客服你好，这个商品是不是正品帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0003",
+      "text": "帮我看看快递有没有丢件",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0004",
+      "text": "帮我看下，帮我接人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0005",
+      "text": "发票能重新开吗可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0006",
+      "text": "客服你好，发票可以开专票吗可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0007",
+      "text": "帮我看下，订单OD20250002是不是取消了帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0008",
+      "text": "帮我看下，订单状态为什么一直没变帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0009",
+      "text": "美妆个护商品能退吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0010",
+      "text": "请问，换货需要重新下单吗谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0011",
+      "text": "客服你好，帮我确认订单金额",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0012",
+      "text": "麻烦问一下，颜色发错了我要换一个谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0013",
+      "text": "客服你好，帮我看看这个订单有没有付款成功怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0014",
+      "text": "帮我看下，这个机器人解决不了",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0015",
+      "text": "客服你好，税号在哪里填写麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0016",
+      "text": "我想确认一下订单信息",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0017",
+      "text": "请问，这个机器人解决不了",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0018",
+      "text": "你好，订单状态为什么一直没变",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0019",
+      "text": "帮我看下，转接人工服务",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0020",
+      "text": "麻烦问一下，换货运费谁承担",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0021",
+      "text": "客服你好，怎么申请电子发票",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0022",
+      "text": "客服你好，订单详情能帮我看一下吗谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0023",
+      "text": "请问，包裹怎么还没更新怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0024",
+      "text": "麻烦问一下，这个机器人解决不了麻烦尽快处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0025",
+      "text": "查询订单OD20251234，手机号13912345678可以吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0026",
+      "text": "麻烦问一下，这个商品是不是正品",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0027",
+      "text": "你好，颜色发错了我要换一个怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0028",
+      "text": "订单OD20251234还能修改吗谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0029",
+      "text": "请问，物流异常怎么处理帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0030",
+      "text": "退货后多久能退款谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0031",
+      "text": "帮我看下，让人工来解决",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0032",
+      "text": "订单OD20251234手机号13800000002怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0033",
+      "text": "你好，发票抬头可以写公司吗可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0034",
+      "text": "你好，怎么申请电子发票谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0035",
+      "text": "帮我看下，这个问题需要人工处理谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0036",
+      "text": "型号买错了可以换吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0037",
+      "text": "尺码不合适能不能换",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0038",
+      "text": "帮我看下，物流超过5天没更新怎么办",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0039",
+      "text": "请问，物流显示已发货但没有轨迹",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0040",
+      "text": "麻烦问一下，让真人联系我谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0041",
+      "text": "客服你好，这款商品质量怎么样谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0042",
+      "text": "帮我看下，商品有什么颜色可以选可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0043",
+      "text": "请问，订单OD20258888物流怎么一直不动可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0044",
+      "text": "客服你好，这款商品有什么规格谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0045",
+      "text": "请问，发票能重新开吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0046",
+      "text": "麻烦问一下，退货后多久能退款谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0047",
+      "text": "请问，家居用品支持七天无理由吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0048",
+      "text": "你好，这个耳机有什么颜色",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0049",
+      "text": "帮我看看这个订单有没有付款成功怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0050",
+      "text": "请问，帮我看看快递有没有丢件麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0051",
+      "text": "这个商品有哪些型号麻烦尽快处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0052",
+      "text": "这个东西不想要了能退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0053",
+      "text": "你好，这个数码配件支持保修吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0054",
+      "text": "客服你好，我不想和机器人说了",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0055",
+      "text": "快递显示派送中多久能到帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0056",
+      "text": "客服你好，型号买错了可以换吗可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0057",
+      "text": "麻烦问一下，我要开发票麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0058",
+      "text": "帮我申请一下发票可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0059",
+      "text": "麻烦问一下，退货需要什么条件可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0060",
+      "text": "商品保修多久谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0061",
+      "text": "请问，帮我看看这个订单有没有付款成功怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0062",
+      "text": "请问，我想确认一下订单信息",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0063",
+      "text": "请问，发票抬头可以写公司吗怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0064",
+      "text": "你好，物流异常怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0065",
+      "text": "麻烦问一下，怎么申请退货怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0066",
+      "text": "请问，发票可以开专票吗麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0067",
+      "text": "请问，请让人工客服处理可以吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0068",
+      "text": "帮我看下，货物运输进度能帮我看一下吗可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0069",
+      "text": "请问，我要转人工麻烦尽快处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0070",
+      "text": "请问，商品页面显示有库存是真的吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0071",
+      "text": "派送中为什么还没收到",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0072",
+      "text": "订单OD20251234是什么状态谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0073",
+      "text": "帮我看下，发票抬头写错了怎么办怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0074",
+      "text": "请问，订单完成后还能开发票吗麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0075",
+      "text": "发票能重新开吗怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0076",
+      "text": "换货需要重新下单吗可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0077",
+      "text": "客服你好，快递员什么时候送过来麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0078",
+      "text": "退货后多久能退款麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0079",
+      "text": "请问，退货后多久能退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0080",
+      "text": "这个商品适合送人吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0081",
+      "text": "帮我看下，发票抬头可以写公司吗麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0082",
+      "text": "这款商品质量怎么样帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0083",
+      "text": "请问，质量问题怎么退款可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0084",
+      "text": "请问，库存不足还能买吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0085",
+      "text": "帮我看下，已经拆封了还能退吗谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0086",
+      "text": "你好，家居用品支持七天无理由吗可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0087",
+      "text": "你好，我想投诉商家可以吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0088",
+      "text": "请问，型号不对怎么换货麻烦尽快处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0089",
+      "text": "请问，发票可以开专票吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0090",
+      "text": "派送中为什么还没收到麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0091",
+      "text": "美妆个护商品能退吗可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0092",
+      "text": "帮我看下，型号不对怎么换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0093",
+      "text": "帮我看下，怎么修改开票信息谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0094",
+      "text": "麻烦问一下，转接人工服务可以吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0095",
+      "text": "你好，帮我确认订单金额可以吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0096",
+      "text": "帮我看下，七天无理由退货怎么操作谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0097",
+      "text": "商家发错货了能换吗怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0098",
+      "text": "货物运输进度能帮我看一下吗麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0099",
+      "text": "客服你好，这个商品有哪些型号谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0100",
+      "text": "帮我看下，我想退货",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0101",
+      "text": "客服你好，帮我办理退货申请谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0102",
+      "text": "帮我看下，订单详情能帮我看一下吗谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0103",
+      "text": "客服你好，我要投诉，转人工帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0104",
+      "text": "物流显示已发货但没有轨迹怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0105",
+      "text": "你好，七天无理由退货怎么操作可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0106",
+      "text": "请问，订单的包裹现在在哪里帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0107",
+      "text": "客服你好，我要找客服经理帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0108",
+      "text": "不要机器人回复可以吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0109",
+      "text": "你好，尺码不合适能不能换麻烦尽快处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0110",
+      "text": "转接人工服务可以吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0111",
+      "text": "帮我看下，物流显示已发货但没有轨迹怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0112",
+      "text": "客服你好，退款什么时候到账",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0113",
+      "text": "你好，订单是否已经支付成功可以吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0114",
+      "text": "发票什么时候能开出来麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0115",
+      "text": "帮我看下，订单OD20250001是什么状态",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0116",
+      "text": "请问，怎么修改开票信息怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0117",
+      "text": "你好，帮我办理退货申请可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0118",
+      "text": "客服你好，帮我查一下快递进度怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0119",
+      "text": "我想确认一下订单信息麻烦尽快处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0120",
+      "text": "客服你好，给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0121",
+      "text": "你好，库存不足还能买吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0122",
+      "text": "帮我看下，这个耳机有什么颜色",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0123",
+      "text": "客服你好，我下单成功了吗帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0124",
+      "text": "这个东西不想要了能退吗怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0125",
+      "text": "这个配件适配什么型号怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0126",
+      "text": "请问，商品有什么颜色可以选可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0127",
+      "text": "帮我看下，这个商品有哪些型号",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0128",
+      "text": "发票金额和订单金额不一致谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0129",
+      "text": "我下单成功了吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0130",
+      "text": "我想投诉商家谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0131",
+      "text": "请问，这个耳机有什么颜色麻烦尽快处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0132",
+      "text": "请问，商品有质量问题了我要退掉帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0133",
+      "text": "客服你好，商品页面显示有库存是真的吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0134",
+      "text": "请问，我要取消订单并退款谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0135",
+      "text": "客服你好，货物现在是什么状态谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0136",
+      "text": "客服你好，物流超过5天没更新怎么办可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0137",
+      "text": "你好，订单是否已经支付成功",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0138",
+      "text": "麻烦问一下，订单OD20251234还能修改吗可以吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0139",
+      "text": "机器人答非所问",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0140",
+      "text": "帮我看下，我要找真人客服麻烦尽快处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0141",
+      "text": "请问，我要找客服经理帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0142",
+      "text": "物流异常怎么处理可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0143",
+      "text": "我想换同款不同颜色",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0144",
+      "text": "麻烦问一下，这个配件适配什么型号帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0145",
+      "text": "平台主要卖哪些商品帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0146",
+      "text": "请问，商品少件了我要退掉麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0147",
+      "text": "请问，我要申请退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0148",
+      "text": "客服你好，换货流程怎么操作",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0149",
+      "text": "这个商品有哪些型号谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0150",
+      "text": "帮我看下，订单信息显示异常怎么办",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0151",
+      "text": "收到的不是我买的颜色可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0152",
+      "text": "请问，这个配件适配什么型号",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0153",
+      "text": "客服你好，发票申请失败怎么办",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0154",
+      "text": "请安排人工跟进谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0155",
+      "text": "发票金额和订单金额不一致怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0156",
+      "text": "帮我看看快递有没有丢件谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0157",
+      "text": "麻烦问一下，这个配件适配什么型号怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0158",
+      "text": "型号买错了可以换吗麻烦尽快处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0159",
+      "text": "查询订单OD20258888，手机号13666668888",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0160",
+      "text": "帮我查一下快递进度帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0161",
+      "text": "请问，快递停在一个地方好几天了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0162",
+      "text": "你好，帮我申请一下发票帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0163",
+      "text": "派送中为什么还没收到谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0164",
+      "text": "帮我看下，退货流程怎么走",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0165",
+      "text": "订单完成后还能开发票吗麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0166",
+      "text": "查询订单OD20250001，手机号13912345678",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0167",
+      "text": "你好，收到的不是我买的颜色",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0168",
+      "text": "帮我看下，这个订单是不是已经完成了怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0169",
+      "text": "麻烦问一下，派送中为什么还没收到麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0170",
+      "text": "帮我看下，物流异常怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0171",
+      "text": "订单完成后还能开发票吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0172",
+      "text": "帮我看下，收到的不是我买的颜色谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0173",
+      "text": "物流超过10天没更新怎么办帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0174",
+      "text": "不要机器人回复帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0175",
+      "text": "客服你好，商品不满意可以退款吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0176",
+      "text": "快递显示派送中多久能到怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0177",
+      "text": "商品规格不对想换货",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0178",
+      "text": "你好，货物运输进度能帮我看一下吗可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0179",
+      "text": "发票金额和订单金额不一致",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0180",
+      "text": "帮我看下，税号在哪里填写",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0181",
+      "text": "请安排人工跟进怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0182",
+      "text": "客服你好，型号发错可以换货吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0183",
+      "text": "退货运费谁承担麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0184",
+      "text": "请问，这个耳机有什么颜色谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0185",
+      "text": "帮我看下，发票邮箱可以改吗帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0186",
+      "text": "请让人工客服处理怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0187",
+      "text": "你好，转接人工服务",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0188",
+      "text": "商品破损了我要退掉",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0189",
+      "text": "麻烦问一下，商品不满意可以退款吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0190",
+      "text": "客服你好，订单OD20250001是不是取消了麻烦尽快处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0191",
+      "text": "这个商品适合送人吗帮我看下",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0192",
+      "text": "帮我看下，帮我看看这个订单有没有付款成功谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0193",
+      "text": "发票邮箱可以改吗麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0194",
+      "text": "快递员什么时候送过来帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0195",
+      "text": "帮我看下，帮我查一下快递进度",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0196",
+      "text": "客服你好，换货需要重新下单吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0197",
+      "text": "请问，换货流程怎么操作怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0198",
+      "text": "客服你好，发票可以开专票吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0199",
+      "text": "麻烦问一下，型号买错了可以换吗可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0200",
+      "text": "商品不能正常使用了我要退掉麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0201",
+      "text": "我要找客服经理谢谢",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0202",
+      "text": "麻烦问一下，查询订单OD20251234，手机号13666668888谢谢",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0203",
+      "text": "帮我看下，物流现在是什么状态怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0204",
+      "text": "你好，机器人答非所问可以吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0205",
+      "text": "帮我查一下货物进度",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0206",
+      "text": "客服你好，企业发票需要税号吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0207",
+      "text": "帮我看下，我想确认一下订单信息",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0208",
+      "text": "签收2天了不想要了可以退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0209",
+      "text": "客服你好，物流异常怎么处理怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0210",
+      "text": "请问，订单信息显示异常怎么办",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0211",
+      "text": "请问，质量问题怎么退款麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0212",
+      "text": "商品有什么颜色可以选",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0213",
+      "text": "商品不满意可以退款吗麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0214",
+      "text": "请问，换货需要重新下单吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0215",
+      "text": "客服你好，货物运输进度能帮我看一下吗帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0216",
+      "text": "客服你好，已经拆封了还能退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0217",
+      "text": "这款商品有什么规格麻烦尽快处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0218",
+      "text": "请问，签收7天了不想要了可以退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0219",
+      "text": "请问，质量问题怎么退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0220",
+      "text": "请问，发票金额和订单金额不一致",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0221",
+      "text": "麻烦问一下，物流显示已发货但没有轨迹怎么处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0222",
+      "text": "你好，订单详情能帮我看一下吗怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0223",
+      "text": "客服你好，查询订单OD20250001，手机号13666668888",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0224",
+      "text": "换货有没有库存限制谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0225",
+      "text": "客服你好，库存不足还能买吗可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0226",
+      "text": "客服你好，签收3天了不想要了可以退吗可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0227",
+      "text": "订单OD20258888是什么状态",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0228",
+      "text": "帮我看下，请让人工客服处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0229",
+      "text": "换货需要多久可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0230",
+      "text": "这个商品保修范围是什么谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0231",
+      "text": "你好，我想换同款不同颜色麻烦尽快处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0232",
+      "text": "麻烦问一下，我想换同款不同颜色怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0233",
+      "text": "请问，电子发票在哪里下载帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0234",
+      "text": "客服你好，我要申请退款谢谢",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0235",
+      "text": "你好，企业发票需要税号吗帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0236",
+      "text": "帮我看下，收到货不喜欢想退帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0237",
+      "text": "我要取消订单并退款帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0238",
+      "text": "已经拆封了还能退吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0239",
+      "text": "你好，订单信息显示异常怎么办",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0240",
+      "text": "订单信息显示异常怎么办怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0241",
+      "text": "帮我看下，我下单成功了吗可以吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0242",
+      "text": "帮我看下，包裹怎么还没更新可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0243",
+      "text": "麻烦问一下，订单OD20258888还能修改吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0244",
+      "text": "请让人工客服处理麻烦尽快处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0245",
+      "text": "收到错误规格怎么处理麻烦尽快处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0246",
+      "text": "客服你好，我想投诉商家怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0247",
+      "text": "质量问题怎么退款",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0248",
+      "text": "发票申请失败怎么办麻烦尽快处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0249",
+      "text": "帮我看下，不要机器人回复帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0250",
+      "text": "订单OD20258888是不是取消了",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0251",
+      "text": "收到的不是我买的颜色谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0252",
+      "text": "麻烦问一下，我下单成功了吗可以吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0253",
+      "text": "你好，怎么申请退货麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0254",
+      "text": "订单是否已经支付成功",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0255",
+      "text": "你好，收到货不喜欢想退",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0256",
+      "text": "你好，这个商品是不是正品",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0257",
+      "text": "你好，人工客服在吗",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0258",
+      "text": "你好，这款商品有什么规格可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0259",
+      "text": "麻烦问一下，请让人工客服处理怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0260",
+      "text": "发票抬头写错了怎么办谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0261",
+      "text": "这个问题需要人工处理麻烦尽快处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0262",
+      "text": "麻烦问一下，我要找客服经理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0263",
+      "text": "帮我看下，我要开发票怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0264",
+      "text": "能不能换成大一号谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0265",
+      "text": "麻烦问一下，让人工来解决怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0266",
+      "text": "订单OD20250001还能修改吗麻烦尽快处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0267",
+      "text": "请问，让人工来解决帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0268",
+      "text": "客服你好，我买错了想退货怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0269",
+      "text": "麻烦问一下，这个商品还有库存吗怎么处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0270",
+      "text": "帮我看下，怎么申请退货",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0271",
+      "text": "型号不对怎么换货谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0272",
+      "text": "帮我看下，公司报销要开发票怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0273",
+      "text": "你好，商品规格怎么选择可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0274",
+      "text": "麻烦问一下，请安排人工跟进",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0275",
+      "text": "帮我看下，家居用品支持七天无理由吗麻烦尽快处理",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0276",
+      "text": "我需要真人帮我处理怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0277",
+      "text": "订单OD20250002还能修改吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0278",
+      "text": "快递是不是已经发货了可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0279",
+      "text": "请问，怎么申请退货可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0280",
+      "text": "你好，我想换货怎么处理",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0281",
+      "text": "物流显示已发货但没有轨迹",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0282",
+      "text": "客服你好，人工客服在吗麻烦尽快处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0283",
+      "text": "麻烦问一下，型号不对怎么换货可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0284",
+      "text": "七天无理由退货怎么操作帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0285",
+      "text": "电子发票在哪里下载怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0286",
+      "text": "麻烦问一下，物流异常怎么处理谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0287",
+      "text": "客服你好，发票能补开吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0288",
+      "text": "帮我看看快递有没有丢件帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0289",
+      "text": "你好，商品坏了我要退掉可以吗",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0290",
+      "text": "这个包裹有没有到本地",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0291",
+      "text": "客服你好，订单信息显示异常怎么办",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0292",
+      "text": "客服你好，发票能补开吗谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0293",
+      "text": "帮我看下，订单OD20250002物流怎么一直不动可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0294",
+      "text": "你好，规格发错可以换货吗谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0295",
+      "text": "帮我看下，帮我看看快递有没有丢件麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0296",
+      "text": "你好，家居用品支持七天无理由吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0297",
+      "text": "你好，电子发票在哪里下载可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0298",
+      "text": "请问，我买错了想退货麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0299",
+      "text": "人工客服在吗怎么处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0300",
+      "text": "客服你好，帮我看看这个订单有没有付款成功",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0301",
+      "text": "客服你好，机器人答非所问",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0302",
+      "text": "请问，帮我办理退货申请",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0303",
+      "text": "订单是否已经支付成功怎么处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0304",
+      "text": "订单OD20258888手机号13912345678麻烦尽快处理",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0305",
+      "text": "这个机器人解决不了帮我看下",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0306",
+      "text": "快递是不是已经发货了麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0307",
+      "text": "你好，给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0308",
+      "text": "请问，发票什么时候能开出来帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0309",
+      "text": "帮我看下，这个包裹有没有到本地可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0310",
+      "text": "你好，快递是不是已经发货了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0311",
+      "text": "客服你好，退货运费谁承担怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0312",
+      "text": "退货流程怎么走怎么处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0313",
+      "text": "客服你好，商品规格怎么选择谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0314",
+      "text": "请问，我买错了想退货",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0315",
+      "text": "帮我看下，退货运费谁承担",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0316",
+      "text": "请问，这款商品有什么规格",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0317",
+      "text": "给我人工客服",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0318",
+      "text": "客服你好，商品少件了我要退掉麻烦尽快处理",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0319",
+      "text": "帮我看下，个人发票和企业发票有什么区别怎么处理",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0320",
+      "text": "帮我看下，这个问题需要人工处理",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0321",
+      "text": "快递停在一个地方好几天了可以吗",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0322",
+      "text": "客服你好，电子发票在哪里下载谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0323",
+      "text": "客服你好，型号买错了可以换吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0324",
+      "text": "麻烦问一下，订单的包裹现在在哪里谢谢",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0325",
+      "text": "发票邮箱可以改吗可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0326",
+      "text": "你好，这个商品适合送人吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0327",
+      "text": "客服你好，这款商品质量怎么样可以吗",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0328",
+      "text": "订单OD20250001物流怎么一直不动麻烦尽快处理",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0329",
+      "text": "你好，我的快递到哪里了帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0330",
+      "text": "客服你好，企业发票需要什么信息谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0331",
+      "text": "请问，这个商品有哪些型号",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0332",
+      "text": "客服你好，我想换同款不同颜色帮我看下",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0333",
+      "text": "帮我看下，我想投诉商家",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0334",
+      "text": "你好，订单OD20251234还能修改吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0335",
+      "text": "客服你好，收到错误规格怎么处理谢谢",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0336",
+      "text": "我想确认一下订单信息帮我看下",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0337",
+      "text": "这个订单是不是还在处理中",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0338",
+      "text": "帮我看下，订单OD20258888是什么状态",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0339",
+      "text": "帮我看下，快递停在一个地方好几天了帮我看下",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0340",
+      "text": "你好，发票申请失败怎么办",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0341",
+      "text": "帮我看下，电子发票在哪里下载可以吗",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0342",
+      "text": "这个商品适合送人吗谢谢",
+      "label": "product_consult",
+      "pred": "product_consult",
+      "raw_output": "product_consult",
+      "cropped_output": "product_consult",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0343",
+      "text": "怎么申请电子发票帮我看下",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0344",
+      "text": "转接人工服务",
+      "label": "human_transfer",
+      "pred": "human_transfer",
+      "raw_output": "human_transfer",
+      "cropped_output": "human_transfer",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0345",
+      "text": "订单OD20258888还能修改吗",
+      "label": "order_query",
+      "pred": "order_query",
+      "raw_output": "order_query",
+      "cropped_output": "order_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0346",
+      "text": "麻烦问一下，帮我申请一下发票谢谢",
+      "label": "invoice_query",
+      "pred": "invoice_query",
+      "raw_output": "invoice_query",
+      "cropped_output": "invoice_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0347",
+      "text": "已经拆封了还能退吗帮我看下",
+      "label": "return_refund",
+      "pred": "return_refund",
+      "raw_output": "return_refund",
+      "cropped_output": "return_refund",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0348",
+      "text": "订单OD20251234的快递到哪了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0349",
+      "text": "请问，我的包裹到哪里了",
+      "label": "logistics_query",
+      "pred": "logistics_query",
+      "raw_output": "logistics_query",
+      "cropped_output": "logistics_query",
+      "correct": true
+    },
+    {
+      "id": "intent_test_0350",
+      "text": "能不能换成白色可以吗",
+      "label": "exchange_after_sale",
+      "pred": "exchange_after_sale",
+      "raw_output": "exchange_after_sale",
+      "cropped_output": "exchange_after_sale",
+      "correct": true
+    }
+  ]
+}

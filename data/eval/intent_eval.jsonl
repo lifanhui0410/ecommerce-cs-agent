@@ -1,0 +1,41 @@
+{"id":"intent_001","text":"我的快递到哪里了","label":"logistics_query"}
+{"id":"intent_002","text":"帮我查一下物流进度","label":"logistics_query"}
+{"id":"intent_003","text":"订单已经发货了吗","label":"logistics_query"}
+{"id":"intent_004","text":"快递 7 天没更新怎么办","label":"logistics_query"}
+{"id":"intent_005","text":"包裹什么时候能送到","label":"logistics_query"}
+
+{"id":"intent_006","text":"帮我查订单 OD20250001，手机号 13800000001","label":"order_query"}
+{"id":"intent_007","text":"我要看一下订单状态","label":"order_query"}
+{"id":"intent_008","text":"这个订单号能不能帮我查询一下","label":"order_query"}
+{"id":"intent_009","text":"订单 OD20250002 是什么状态","label":"order_query"}
+{"id":"intent_010","text":"帮我确认一下订单信息","label":"order_query"}
+
+{"id":"intent_011","text":"我想退货","label":"return_refund"}
+{"id":"intent_012","text":"签收三天了不想要了能退吗","label":"return_refund"}
+{"id":"intent_013","text":"怎么申请退款","label":"return_refund"}
+{"id":"intent_014","text":"我要办理退货申请","label":"return_refund"}
+{"id":"intent_015","text":"商品破损了我要退掉","label":"return_refund"}
+
+{"id":"intent_016","text":"尺码不合适可以换货吗","label":"exchange_after_sale"}
+{"id":"intent_017","text":"颜色发错了我要换一个","label":"exchange_after_sale"}
+{"id":"intent_018","text":"能不能帮我换成大一号","label":"exchange_after_sale"}
+{"id":"intent_019","text":"商品规格不对怎么换货","label":"exchange_after_sale"}
+{"id":"intent_020","text":"我收到的型号不对想换货","label":"exchange_after_sale"}
+
+{"id":"intent_021","text":"怎么开发票","label":"invoice_query"}
+{"id":"intent_022","text":"企业发票需要提供什么信息","label":"invoice_query"}
+{"id":"intent_023","text":"我要申请电子发票","label":"invoice_query"}
+{"id":"intent_024","text":"发票抬头可以写公司吗","label":"invoice_query"}
+{"id":"intent_025","text":"税号在哪里填写","label":"invoice_query"}
+
+{"id":"intent_026","text":"这个商品还有库存吗","label":"product_consult"}
+{"id":"intent_027","text":"这款耳机支持保修吗","label":"product_consult"}
+{"id":"intent_028","text":"平台主要卖哪些商品","label":"product_consult"}
+{"id":"intent_029","text":"这个商品有什么规格","label":"product_consult"}
+{"id":"intent_030","text":"这个数码配件保修多久","label":"product_consult"}
+
+{"id":"intent_031","text":"我要转人工","label":"human_transfer"}
+{"id":"intent_032","text":"帮我接人工客服","label":"human_transfer"}
+{"id":"intent_033","text":"这个机器人解决不了，找人工","label":"human_transfer"}
+{"id":"intent_034","text":"我要投诉，给我人工","label":"human_transfer"}
+{"id":"intent_035","text":"请让真人客服联系我","label":"human_transfer"}
